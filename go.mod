@@ -1,3 +1,3 @@
-module github.com/JUDORAVI/sre-oncall-roulette
+module github.com/JUDORAVI/oncall-roulette
 
 go 1.22

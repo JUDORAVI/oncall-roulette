@@ -19,7 +19,7 @@ permissions:
   packages: write
 
 concurrency:
-  group: deploy-sre-oncall-roulette-${{ inputs.target || 'ecs' }}
+  group: deploy-oncall-roulette-${{ inputs.target || 'ecs' }}
   cancel-in-progress: false
 
 env:

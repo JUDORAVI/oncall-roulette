@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/JUDORAVI/sre-oncall-roulette/internal/app"
+	"github.com/JUDORAVI/oncall-roulette/internal/app"
 )
 
 func main() {
