@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: oncall-roulette
+  namespace: oncall-roulette
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: oncall-roulette.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: oncall-roulette
+                port:
+                  name: http
+  tls:
+    - hosts: [oncall-roulette.example.com]
+      secretName: oncall-roulette-tls

@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: oncall-roulette
+  namespace: oncall-roulette
+  labels:
+    app.kubernetes.io/name: oncall-roulette
+spec:
+  selector:
+    app.kubernetes.io/name: oncall-roulette
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
